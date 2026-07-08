@@ -1,0 +1,734 @@
+`+`+`+_**_`><html>_+`+`+`
+`+`+`+_<body>_+`+`+`
+`+`+`+_<!--StartFragment--><div ccp_infra_version='3' ccp_infra_timestamp='1783483533718' ccp_infra_user_hash='1565411791' ccp_infra_copy_id='c43a71b3-025c-4933-b658-589da25f6f24' data-ccp-timestamp='1783483533718'><html><head><meta name=ProgId content=Excel.Sheet><meta name=Generator content="Microsoft Excel 15"><style>table_+`+`+`
+	`+`+`+_{mso-displayed-decimal-separator:"\,";_+`+`+`
+	`+`+`+_mso-displayed-thousand-separator:"\.";}_+`+`+`
+`+`+`+_tr_+`+`+`
+	`+`+`+_{mso-height-source:auto;}_+`+`+`
+`+`+`+_col_+`+`+`
+	`+`+`+_{mso-wbq. idth-source:auto;}_+`+`+`
+`+`+`+_td_+`+`+`
+	`+`+`+_{padding-top:1px;_+`+`+`
+	`+`+`+_padding-right:1px;_+`+`+`
+	`+`+`+_padding-left:1px;_+`+`+`
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl21
+	{color:#2C95AB;
+	font-size:10.0pt;
+	font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	background:#EAF0F4;
+	mso-pattern:black none;}
+.xl29
+	{font-size:10.0pt;
+	text-align:center;}
+.xl31
+	{font-size:10.0pt;
+	text-align:left;}
+.xl56
+	{color:white;
+	font-size:10.0pt;
+	font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	background:#2C95AB;
+	mso-pattern:black none;
+	white-space:normal;}
+</style></head><body link="#0563C1" vlink="#954F72">
+Cost of capital in different countries by technology and regions |   |   |  
+-- | -- | -- | --
+Project | Country | Year FID | WACC values |   |   |  
+100 MW Solar | Brazil | 2019 | 14,5% |   |   |  
+100 MW Solar | Brazil | 2021 | 13,6% |   |   |  
+100 MW Solar | India | 2019 | 11,7% |   |   |  
+100 MW Solar | India | 2021 | 11,2% |   |   |  
+100 MW Solar | Indonesia | 2019 | 8,0% |   |   |  
+100 MW Solar | Indonesia | 2021 | 8,0% |   |   |  
+100 MW Solar | Mexico | 2019 | 6,3% |   |   |  
+100 MW Solar | Mexico | 2019 | 6,3% |   |   |  
+100 MW Solar | Mexico | 2021 | 6,0% |   |   |  
+100 MW Solar | Mexico | 2021 | 6,0% |   |   |  
+100 MW Solar | South Africa | 2019 | 6,6% |   |   |  
+100 MW Solar | South Africa | 2019 | 6,6% |   |   |  
+100 MW Solar | South Africa | 2021 | 6,6% |   |   |  
+100 MW Solar | South Africa | 2021 | 6,6% |   |   |  
+250 MW Gas | Brazil | 2019 | 14,0% |   |   |  
+250 MW Gas | Brazil | 2021 | 13,1% |   |   |  
+250 MW Gas | India | 2019 | 11,7% |   |   |  
+250 MW Gas | India | 2021 | 11,2% |   |   |  
+250 MW Gas | Indonesia | 2019 | 7,5% |   |   |  
+250 MW Gas | Indonesia | 2021 | 7,5% |   |   |  
+250 MW Gas | Mexico | 2019 | 5,5% |   |   |  
+250 MW Gas | Mexico | 2019 | 5,5% |   |   |  
+250 MW Gas | Mexico | 2021 | 5,8% |   |   |  
+250 MW Gas | Mexico | 2021 | 5,8% |   |   |  
+250 MW Gas | South Africa | 2019 | 6,1% |   |   |  
+250 MW Gas | South Africa | 2019 | 6,1% |   |   |  
+250 MW Gas | South Africa | 2021 | 6,1% |   |   |  
+250 MW Gas | South Africa | 2021 | 6,1% |   |   |  
+100 MW Solar | Brazil | 2019 | 9,3% |   |   |  
+100 MW Solar | Brazil | 2021 | 8,3% |   |   |  
+100 MW Solar | India | 2019 | 8,0% |   |   |  
+100 MW Solar | India | 2021 | 8,0% |   |   |  
+100 MW Solar | Indonesia | 2019 | 10,3% |   |   |  
+100 MW Solar | Indonesia | 2021 | 10,3% |   |   |  
+250 MW Gas | India | 2019 | 9,0% |   |   |  
+250 MW Gas | India | 2021 | 10,0% |   |   |  
+250 MW Gas | Indonesia | 2019 | 10,3% |   |   |  
+250 MW Gas | Indonesia | 2021 | 11,3% |   |   |  
+100 MW Solar | South Africa | 2019 | 7,2% |   |   |  
+100 MW Solar | South Africa | 2021 | 5,8% |   |   |  
+100 MW Solar | Brazil | 2019 | 11,2% |   |   |  
+100 MW Solar | Brazil | 2021 | 14,0% |   |   |  
+100 MW Solar | India | 2019 | 8,2% |   |   |  
+100 MW Solar | India | 2021 | 8,2% |   |   |  
+100 MW Solar | Indonesia | 2019 | 8,7% |   |   |  
+100 MW Solar | Indonesia | 2021 | 9,5% |   |   |  
+100 MW Solar | Mexico | 2019 | 11,8% |   |   |  
+100 MW Solar | Mexico | 2021 | 11,0% |   |   |  
+100 MW Solar | South Africa | 2019 | 12,4% |   |   |  
+100 MW Solar | South Africa | 2021 | 10,9% |   |   |  
+250 MW Gas | India | 2019 | 8,2% |   |   |  
+250 MW Gas | India | 2021 | 8,2% |   |   |  
+250 MW Gas | Indonesia | 2019 | 8,7% |   |   |  
+250 MW Gas | Indonesia | 2021 | 9,5% |   |   |  
+250 MW Gas | Mexico | 2019 | 11,0% |   |   |  
+250 MW Gas | Mexico | 2021 | 10,3% |   |   |  
+250 MW Gas | South Africa | 2019 | 11,7% |   |   |  
+250 MW Gas | South Africa | 2021 | 10,9% |   |   |  
+100 MW Solar | Brazil | 2019 | 12,0% |   |   |  
+100 MW Solar | Brazil | 2021 | 16,0% |   |   |  
+100 MW Solar | Mexico | 2019 | 10,0% |   |   |  
+100 MW Solar | Mexico | 2021 | 12,0% |   |   |  
+100 MW Solar | South Africa | 2019 | 12,0% |   |   |  
+100 MW Solar | South Africa | 2021 | 16,0% |   |   |  
+250 MW Gas | Brazil | 2019 | 12,0% |   |   |  
+250 MW Gas | Brazil | 2021 | 16,0% |   |   |  
+250 MW Gas | Mexico | 2019 | 10,0% |   |   |  
+250 MW Gas | Mexico | 2021 | 12,0% |   |   |  
+250 MW Gas | South Africa | 2019 | 12,0% |   |   |  
+250 MW Gas | South Africa | 2021 | 16,0% |   |   |  
+100 MW Solar | India | 2019 | 15,9% |   |   |  
+100 MW Solar | India | 2021 | 17,0% |   |   |  
+100 MW Solar | Indonesia | 2019 | 14,4% |   |   |  
+100 MW Solar | Indonesia | 2021 | 15,5% |   |   |  
+100 MW Solar | South Africa | 2019 | 17,1% |   |   |  
+100 MW Solar | South Africa | 2021 | 18,1% |   |   |  
+250 MW Gas | Brazil | 2019 | 15,9% |   |   |  
+250 MW Gas | Brazil | 2021 | 17,0% |   |   |  
+250 MW Gas | India | 2019 | 12,8% |   |   |  
+250 MW Gas | India | 2021 | 13,8% |   |   |  
+250 MW Gas | Indonesia | 2019 | 11,3% |   |   |  
+250 MW Gas | Indonesia | 2021 | 12,4% |   |   |  
+250 MW Gas | Mexico | 2019 | 14,5% |   |   |  
+250 MW Gas | Mexico | 2021 | 15,6% |   |   |  
+250 MW Gas | South Africa | 2019 | 15,0% |   |   |  
+250 MW Gas | South Africa | 2021 | 16,0% |   |   |  
+100 MW Solar | Brazil | 2021 | 18,0% |   |   |  
+250 MW Gas | Brazil | 2021 | 16,7% |   |   |  
+100 MW Solar | Indonesia | 2019 | 11,0% |   |   |  
+100 MW Solar | Indonesia | 2021 | 12,0% |   |   |  
+250 MW Gas | Indonesia | 2019 | 11,6% |   |   |  
+250 MW Gas | Indonesia | 2021 | 13,2% |   |   |  
+100 MW Solar | India | 2021 | 9,0% |   |   |  
+100 MW Solar | Brazil | 2021 | 10,0% |   |   |  
+100 MW Solar | India | 2021 | 9,0% |   |   |  
+100 MW Solar | Mexico | 2021 | 9,5% |   |   |  
+100 MW Solar | South Africa | 2021 | 11,5% |   |   |  
+100 MW Solar | Indonesia | 2021 | 8,6% |   |   |  
+250 MW Gas | Indonesia | 2021 | 8,6% |   |   |  
+100 MW Solar | Brazil | 2019 | 9,1% |   |   |  
+100 MW Solar | Brazil | 2021 | 10,5% |   |   |  
+100 MW Solar | India | 2019 | 8,9% |   |   |  
+100 MW Solar | India | 2021 | 10,3% |   |   |  
+100 MW Solar | Indonesia | 2019 | 6,5% |   |   |  
+100 MW Solar | Indonesia | 2021 | 8,0% |   |   |  
+100 MW Solar | Mexico | 2019 | 9,6% |   |   |  
+100 MW Solar | Mexico | 2021 | 11,0% |   |   |  
+100 MW Solar | South Africa | 2019 | 10,2% |   |   |  
+100 MW Solar | South Africa | 2021 | 11,7% |   |   |  
+250 MW Gas | Brazil | 2019 | 9,8% |   |   |  
+250 MW Gas | Brazil | 2021 | 11,2% |   |   |  
+250 MW Gas | India | 2019 | 9,6% |   |   |  
+250 MW Gas | India | 2021 | 11,1% |   |   |  
+250 MW Gas | Indonesia | 2019 | 7,2% |   |   |  
+250 MW Gas | Indonesia | 2021 | 8,7% |   |   |  
+250 MW Gas | Mexico | 2019 | 10,3% |   |   |  
+250 MW Gas | Mexico | 2021 | 11,8% |   |   |  
+250 MW Gas | South Africa | 2019 | 10,9% |   |   |  
+250 MW Gas | South Africa | 2021 | 12,4% |   |   |  
+100 MW Solar | Brazil | 2019 | 11,9% |   |   |  
+100 MW Solar | Brazil | 2021 | 11,2% |   |   |  
+100 MW Solar | India | 2019 | 9,6% |   |   |  
+100 MW Solar | India | 2021 | 8,9% |   |   |  
+100 MW Solar | Indonesia | 2019 | 8,0% |   |   |  
+100 MW Solar | Indonesia | 2021 | 7,2% |   |   |  
+100 MW Solar | Mexico | 2019 | 8,9% |   |   |  
+100 MW Solar | Mexico | 2021 | 8,1% |   |   |  
+100 MW Solar | South Africa | 2019 | 10,2% |   |   |  
+100 MW Solar | South Africa | 2021 | 9,5% |   |   |  
+250 MW Gas | Brazil | 2019 | 11,9% |   |   |  
+250 MW Gas | Brazil | 2021 | 11,2% |   |   |  
+250 MW Gas | India | 2019 | 9,6% |   |   |  
+250 MW Gas | India | 2021 | 8,9% |   |   |  
+250 MW Gas | Indonesia | 2019 | 8,0% |   |   |  
+250 MW Gas | Indonesia | 2021 | 7,2% |   |   |  
+250 MW Gas | Mexico | 2019 | 8,9% |   |   |  
+250 MW Gas | Mexico | 2021 | 8,1% |   |   |  
+250 MW Gas | South Africa | 2019 | 10,2% |   |   |  
+250 MW Gas | South Africa | 2021 | 9,5% |   |   |  
+100 MW Solar | Brazil | 2019 | 11,1% |   |   |  
+100 MW Solar | Brazil | 2021 | 10,8% |   |   |  
+100 MW Solar | Mexico | 2019 | 9,3% |   |   |  
+100 MW Solar | Mexico | 2021 | 10,3% |   |   |  
+250 MW Gas | Brazil | 2019 | 12,7% |   |   |  
+250 MW Gas | Brazil | 2021 | 11,6% |   |   |  
+250 MW Gas | Mexico | 2019 | 9,0% |   |   |  
+250 MW Gas | Mexico | 2021 | 10,3% |   |   |  
+100 MW Solar | Brazil | 2019 | 15,1% |   |   |  
+100 MW Solar | Mexico | 2019 | 12,8% |   |   |  
+100 MW Solar | Mexico | 2021 | 13,1% |   |   |  
+100 MW Solar | India | 2021 | 10,7% |   |   |  
+250 MW Gas | India | 2021 | 15,5% |   |   |  
+100 MW Solar | Indonesia | 2021 | 8,7% |   |   |  
+100 MW Solar | Brazil | 2019 | 12,6% |   |   |  
+100 MW Solar | Brazil | 2021 | 13,5% |   |   |  
+250 MW Gas | Brazil | 2019 | 15,4% |   |   |  
+250 MW Gas | Brazil | 2021 | 16,3% |   |   |  
+100 MW Solar | Brazil | 2019 | 12,6% |   |   |  
+100 MW Solar | Brazil | 2021 | 14,7% |   |   |  
+100 MW Solar | India | 2019 | 8,2% |   |   |  
+100 MW Solar | India | 2021 | 8,2% |   |   |  
+100 MW Solar | Indonesia | 2019 | 10,3% |   |   |  
+100 MW Solar | Indonesia | 2021 | 10,3% |   |   |  
+250 MW Gas | Brazil | 2019 | 14,7% |   |   |  
+250 MW Gas | Brazil | 2021 | 18,1% |   |   |  
+250 MW Gas | India | 2019 | 11,1% |   |   |  
+250 MW Gas | India | 2021 | 13,2% |   |   |  
+250 MW Gas | Indonesia | 2019 | 10,3% |   |   |  
+250 MW Gas | Indonesia | 2021 | 10,3% |   |   |  
+100 MW Solar | Brazil | 2019 | 12,1% |   |   |  
+100 MW Solar | Brazil | 2021 | 12,7% |   |   |  
+100 MW Solar | India | 2019 | 10,6% |   |   |  
+100 MW Solar | India | 2021 | 11,0% |   |   |  
+100 MW Solar | Indonesia | 2019 | 9,2% |   |   |  
+100 MW Solar | Indonesia | 2021 | 9,6% |   |   |  
+100 MW Solar | Mexico | 2019 | 9,9% |   |   |  
+100 MW Solar | Mexico | 2021 | 10,4% |   |   |  
+100 MW Solar | South Africa | 2019 | 13,0% |   |   |  
+100 MW Solar | South Africa | 2021 | 13,5% |   |   |  
+250 MW Gas | Brazil | 2019 | 12,6% |   |   |  
+250 MW Gas | Brazil | 2021 | 13,0% |   |   |  
+250 MW Gas | India | 2019 | 10,8% |   |   |  
+250 MW Gas | India | 2021 | 11,2% |   |   |  
+250 MW Gas | Indonesia | 2019 | 9,4% |   |   |  
+250 MW Gas | Indonesia | 2021 | 9,8% |   |   |  
+250 MW Gas | Mexico | 2019 | 10,3% |   |   |  
+250 MW Gas | Mexico | 2021 | 10,7% |   |   |  
+250 MW Gas | South Africa | 2019 | 13,2% |   |   |  
+250 MW Gas | South Africa | 2021 | 13,6% |   |   |  
+100 MW Solar | Brazil | 2019 | 7,3% |   |   |  
+100 MW Solar | Brazil | 2021 | 6,6% |   |   |  
+100 MW Solar | India | 2019 | 7,7% |   |   |  
+100 MW Solar | India | 2021 | 7,0% |   |   |  
+100 MW Solar | Indonesia | 2019 | 7,2% |   |   |  
+100 MW Solar | Indonesia | 2021 | 6,5% |   |   |  
+100 MW Solar | Mexico | 2019 | 8,9% |   |   |  
+100 MW Solar | Mexico | 2021 | 8,1% |   |   |  
+100 MW Solar | South Africa | 2019 | 10,1% |   |   |  
+100 MW Solar | South Africa | 2021 | 9,4% |   |   |  
+250 MW Gas | Brazil | 2019 | 7,3% |   |   |  
+250 MW Gas | Brazil | 2021 | 6,6% |   |   |  
+250 MW Gas | India | 2019 | 7,7% |   |   |  
+250 MW Gas | India | 2021 | 7,0% |   |   |  
+250 MW Gas | Indonesia | 2019 | 7,2% |   |   |  
+250 MW Gas | Indonesia | 2021 | 6,5% |   |   |  
+250 MW Gas | Mexico | 2019 | 8,9% |   |   |  
+250 MW Gas | Mexico | 2021 | 8,1% |   |   |  
+250 MW Gas | South Africa | 2019 | 10,1% |   |   |  
+250 MW Gas | South Africa | 2021 | 9,4% |   |   |  
+100 MW Solar | India | 2019 | 6,8% |   |   |  
+100 MW Solar | India | 2021 | 6,8% |   |   |  
+100 MW Solar | Indonesia | 2019 | 5,7% |   |   |  
+100 MW Solar | Indonesia | 2021 | 5,7% |   |   |  
+100 MW Solar | South Africa | 2019 | 8,0% |   |   |  
+100 MW Solar | South Africa | 2021 | 8,0% |   |   |  
+100 MW Solar | Brazil | 2019 | 9,7% |   |   |  
+100 MW Solar | Brazil | 2021 | 8,7% |   |   |  
+100 MW Solar | India | 2019 | 10,0% |   |   |  
+100 MW Solar | India | 2021 | 10,0% |   |   |  
+100 MW Solar | Indonesia | 2019 | 12,3% |   |   |  
+100 MW Solar | Indonesia | 2021 | 12,3% |   |   |  
+250 MW Gas | India | 2019 | 12,0% |   |   |  
+250 MW Gas | India | 2021 | 13,0% |   |   |  
+250 MW Gas | Indonesia | 2019 | 13,3% |   |   |  
+250 MW Gas | Indonesia | 2021 | 14,3% |   |   |  
+100 MW Solar | South Africa | 2019 | 8,6% |   |   |  
+100 MW Solar | South Africa | 2021 | 7,2% |   |   |  
+100 MW Solar | Brazil | 2019 | 12,6% |   |   |  
+100 MW Solar | Brazil | 2021 | 15,3% |   |   |  
+100 MW Solar | India | 2019 | 9,6% |   |   |  
+100 MW Solar | India | 2021 | 9,6% |   |   |  
+100 MW Solar | Indonesia | 2019 | 10,3% |   |   |  
+100 MW Solar | Indonesia | 2021 | 10,3% |   |   |  
+100 MW Solar | Mexico | 2019 | 13,2% |   |   |  
+100 MW Solar | Mexico | 2021 | 12,5% |   |   |  
+100 MW Solar | South Africa | 2019 | 13,9% |   |   |  
+100 MW Solar | South Africa | 2021 | 13,2% |   |   |  
+250 MW Gas | India | 2019 | 9,6% |   |   |  
+250 MW Gas | India | 2021 | 9,6% |   |   |  
+250 MW Gas | Indonesia | 2019 | 10,3% |   |   |  
+250 MW Gas | Indonesia | 2021 | 11,0% |   |   |  
+250 MW Gas | Mexico | 2019 | 12,5% |   |   |  
+250 MW Gas | Mexico | 2021 | 11,8% |   |   |  
+250 MW Gas | South Africa | 2019 | 13,2% |   |   |  
+250 MW Gas | South Africa | 2021 | 12,4% |   |   |  
+100 MW Solar | Brazil | 2021 | 18,3% |   |   |  
+250 MW Gas | Brazil | 2021 | 17,3% |   |   |  
+100 MW Solar | Indonesia | 2019 | 12,0% |   |   |  
+100 MW Solar | Indonesia | 2021 | 13,0% |   |   |  
+250 MW Gas | Indonesia | 2019 | 12,6% |   |   |  
+250 MW Gas | Indonesia | 2021 | 13,7% |   |   |  
+100 MW Solar | Brazil | 2021 | 12,5% |   |   |  
+100 MW Solar | India | 2021 | 11,5% |   |   |  
+100 MW Solar | Mexico | 2021 | 12,0% |   |   |  
+100 MW Solar | South Africa | 2021 | 14,5% |   |   |  
+100 MW Solar | Indonesia | 2021 | 10,6% |   |   |  
+250 MW Gas | Indonesia | 2021 | 10,6% |   |   |  
+100 MW Solar | Brazil | 2019 | 13,3% |   |   |  
+100 MW Solar | Brazil | 2021 | 11,9% |   |   |  
+100 MW Solar | India | 2019 | 11,1% |   |   |  
+100 MW Solar | India | 2021 | 9,6% |   |   |  
+100 MW Solar | Indonesia | 2019 | 9,5% |   |   |  
+100 MW Solar | Indonesia | 2021 | 8,0% |   |   |  
+100 MW Solar | Mexico | 2019 | 10,3% |   |   |  
+100 MW Solar | Mexico | 2021 | 8,9% |   |   |  
+100 MW Solar | South Africa | 2019 | 11,7% |   |   |  
+100 MW Solar | South Africa | 2021 | 10,2% |   |   |  
+250 MW Gas | Brazil | 2019 | 13,3% |   |   |  
+250 MW Gas | Brazil | 2021 | 11,9% |   |   |  
+250 MW Gas | India | 2019 | 11,1% |   |   |  
+250 MW Gas | India | 2021 | 9,6% |   |   |  
+250 MW Gas | Indonesia | 2019 | 9,5% |   |   |  
+250 MW Gas | Indonesia | 2021 | 8,0% |   |   |  
+250 MW Gas | Mexico | 2019 | 10,3% |   |   |  
+250 MW Gas | Mexico | 2021 | 8,9% |   |   |  
+250 MW Gas | South Africa | 2019 | 11,7% |   |   |  
+250 MW Gas | South Africa | 2021 | 10,2% |   |   |  
+100 MW Solar | Indonesia | 2021 | 11,8% |   |   |  
+100 MW Solar | Brazil | 2019 | 16,7% |   |   |  
+100 MW Solar | Brazil | 2021 | 18,1% |   |   |  
+100 MW Solar | India | 2019 | 11,1% |   |   |  
+100 MW Solar | India | 2021 | 11,1% |   |   |  
+100 MW Solar | Indonesia | 2019 | 14,8% |   |   |  
+100 MW Solar | Indonesia | 2021 | 14,8% |   |   |  
+250 MW Gas | Brazil | 2019 | 18,1% |   |   |  
+250 MW Gas | Brazil | 2021 | 21,5% |   |   |  
+250 MW Gas | India | 2019 | 15,4% |   |   |  
+250 MW Gas | India | 2021 | 16,8% |   |   |  
+250 MW Gas | Indonesia | 2019 | 14,8% |   |   |  
+250 MW Gas | Indonesia | 2021 | 14,8% |   |   |  
+100 MW Solar | Brazil | 2019 | 7,9% |   |   |  
+100 MW Solar | Brazil | 2021 | 7,3% |   |   |  
+100 MW Solar | India | 2019 | 8,4% |   |   |  
+100 MW Solar | India | 2021 | 7,7% |   |   |  
+100 MW Solar | Indonesia | 2019 | 8,0% |   |   |  
+100 MW Solar | Indonesia | 2021 | 7,2% |   |   |  
+100 MW Solar | Mexico | 2019 | 9,6% |   |   |  
+100 MW Solar | Mexico | 2021 | 8,9% |   |   |  
+100 MW Solar | South Africa | 2019 | 10,8% |   |   |  
+100 MW Solar | South Africa | 2021 | 10,1% |   |   |  
+250 MW Gas | Brazil | 2019 | 7,9% |   |   |  
+250 MW Gas | Brazil | 2021 | 7,3% |   |   |  
+250 MW Gas | India | 2019 | 8,4% |   |   |  
+250 MW Gas | India | 2021 | 7,7% |   |   |  
+250 MW Gas | Indonesia | 2019 | 8,0% |   |   |  
+250 MW Gas | Indonesia | 2021 | 7,2% |   |   |  
+250 MW Gas | Mexico | 2019 | 9,6% |   |   |  
+250 MW Gas | Mexico | 2021 | 8,9% |   |   |  
+250 MW Gas | South Africa | 2019 | 10,8% |   |   |  
+250 MW Gas | South Africa | 2021 | 10,1% |   |   |  
+100 MW Solar | India | 2019 | 9,6% |   |   |  
+100 MW Solar | India | 2021 | 9,6% |   |   |  
+100 MW Solar | Indonesia | 2019 | 8,7% |   |   |  
+100 MW Solar | Indonesia | 2021 | 8,7% |   |   |  
+100 MW Solar | South Africa | 2019 | 10,9% |   |   |  
+100 MW Solar | South Africa | 2021 | 10,9% |   |   |  
+100 MW Solar | Brazil | 2019 | 12,3% | Median values |   |  
+100 MW Solar | India | 2019 | 9,5% | Median values |   |  
+100 MW Solar | Indonesia | 2019 | 9,3% | Median values |   |  
+100 MW Solar | Mexico | 2019 | 9,8% | Median values |   |  
+100 MW Solar | South Africa | 2019 | 10,3% | Median values |   |  
+100 MW Solar | Brazil | 2021 | 13,0% | Median values |   |  
+100 MW Solar | India | 2021 | 9,8% | Median values |   |  
+100 MW Solar | Indonesia | 2021 | 10,0% | Median values |   |  
+100 MW Solar | Mexico | 2021 | 9,8% | Median values |   |  
+100 MW Solar | South Africa | 2021 | 10,3% | Median values |   |  
+250 MW Gas | Brazil | 2019 | 12,8% | Median values |   |  
+250 MW Gas | India | 2019 | 10,3% | Median values |   |  
+250 MW Gas | Indonesia | 2019 | 9,5% | Median values |   |  
+250 MW Gas | Mexico | 2019 | 9,8% | Median values |   |  
+250 MW Gas | South Africa | 2019 | 11,3% | Median values |   |  
+250 MW Gas | Brazil | 2021 | 14,3% | Median values |   |  
+250 MW Gas | India | 2021 | 10,5% | Median values |   |  
+250 MW Gas | Indonesia | 2021 | 10,5% | Median values |   |  
+250 MW Gas | Mexico | 2021 | 9,8% | Median values |   |  
+250 MW Gas | South Africa | 2021 | 11,3% | Median values |   |  
+100 MW Solar | Brazil | 2022 | 5,7% |   |   |  
+100 MW Solar | Brazil | 2022 | 15,3% |   |   |  
+100 MW Solar | Brazil | 2022 | 13,0% |   |   |  
+100 MW Solar | Brazil | 2022 | 8,7% |   |   |  
+100 MW Solar | Brazil | 2022 | 11,5% |   |   |  
+100 MW Solar | Brazil | 2022 | 10,5% |   |   |  
+100 MW Solar | Brazil | 2022 | 12,4% |   |   |  
+100 MW Solar | Brazil | 2022 | 10,1% |   |   |  
+100 MW Solar | Brazil | 2022 | 10,7% |   |   |  
+100 MW Solar | Brazil | 2022 | 7,9% |   |   |  
+100 MW Solar | Brazil | 2022 | 8,0% |   |   |  
+100 MW Solar | Brazil | 2022 | 6,7% |   |   |  
+100 MW Solar | Brazil | 2022 | 17,3% |   |   |  
+100 MW Solar | Brazil | 2022 | 13,0% |   |   |  
+100 MW Solar | Brazil | 2022 | 8,7% |   |   |  
+100 MW Solar | Brazil | 2022 | 14,0% |   |   |  
+100 MW Solar | Brazil | 2022 | 11,0% |   |   |  
+100 MW Solar | Brazil | 2022 | 12,6% |   |   |  
+100 MW Solar | Brazil | 2022 | 12,1% |   |   |  
+100 MW Solar | Brazil | 2022 | 12,0% |   |   |  
+100 MW Solar | Brazil | 2022 | 7,9% |   |   |  
+100 MW Solar | Brazil | 2022 | 10,0% |   |   |  
+100 MW Solar | India | 2022 | 7,6% |   |   |  
+100 MW Solar | India | 2022 | 12,2% |   |   |  
+100 MW Solar | India | 2022 | 9,3% |   |   |  
+100 MW Solar | India | 2022 | 10,5% |   |   |  
+100 MW Solar | India | 2022 | 5,0% |   |   |  
+100 MW Solar | India | 2022 | 7,0% |   |   |  
+100 MW Solar | India | 2022 | 9,0% |   |   |  
+100 MW Solar | India | 2022 | 6,0% |   |   |  
+100 MW Solar | India | 2022 | 10,0% |   |   |  
+100 MW Solar | India | 2022 | 10,0% |   |   |  
+100 MW Solar | India | 2022 | 8,4% |   |   |  
+100 MW Solar | India | 2022 | 8,0% |   |   |  
+100 MW Solar | India | 2022 | 8,2% |   |   |  
+100 MW Solar | India | 2022 | 14,2% |   |   |  
+100 MW Solar | India | 2022 | 9,8% |   |   |  
+100 MW Solar | India | 2022 | 10,5% |   |   |  
+100 MW Solar | India | 2022 | 5,0% |   |   |  
+100 MW Solar | India | 2022 | 9,0% |   |   |  
+100 MW Solar | India | 2022 | 12,0% |   |   |  
+100 MW Solar | India | 2022 | 7,4% |   |   |  
+100 MW Solar | India | 2022 | 12,0% |   |   |  
+100 MW Solar | India | 2022 | 12,0% |   |   |  
+100 MW Solar | India | 2022 | 8,4% |   |   |  
+100 MW Solar | India | 2022 | 10,0% |   |   |  
+100 MW Solar | Indonesia | 2022 | 12,0% |   |   |  
+100 MW Solar | Indonesia | 2022 | 7,0% |   |   |  
+100 MW Solar | Indonesia | 2022 | 7,5% |   |   |  
+100 MW Solar | Indonesia | 2022 | 6,4% |   |   |  
+100 MW Solar | Indonesia | 2022 | 8,7% |   |   |  
+100 MW Solar | Indonesia | 2022 | 7,8% |   |   |  
+100 MW Solar | Indonesia | 2022 | 8,5% |   |   |  
+100 MW Solar | Indonesia | 2022 | 7,0% |   |   |  
+100 MW Solar | Indonesia | 2022 | 14,0% |   |   |  
+100 MW Solar | Indonesia | 2022 | 7,0% |   |   |  
+100 MW Solar | Indonesia | 2022 | 7,5% |   |   |  
+100 MW Solar | Indonesia | 2022 | 6,4% |   |   |  
+100 MW Solar | Indonesia | 2022 | 9,2% |   |   |  
+100 MW Solar | Indonesia | 2022 | 9,4% |   |   |  
+100 MW Solar | Indonesia | 2022 | 10,1% |   |   |  
+100 MW Solar | Indonesia | 2022 | 7,0% |   |   |  
+100 MW Solar | Mexico | 2022 | 10,7% |   |   |  
+100 MW Solar | Mexico | 2022 | 13,9% |   |   |  
+100 MW Solar | Mexico | 2022 | 10,6% |   |   |  
+100 MW Solar | Mexico | 2022 | 7,0% |   |   |  
+100 MW Solar | Mexico | 2022 | 11,0% |   |   |  
+100 MW Solar | Mexico | 2022 | 9,9% |   |   |  
+100 MW Solar | Mexico | 2022 | 10,6% |   |   |  
+100 MW Solar | Mexico | 2022 | 8,2% |   |   |  
+100 MW Solar | Mexico | 2022 | 9,0% |   |   |  
+100 MW Solar | Mexico | 2022 | 11,6% |   |   |  
+100 MW Solar | Mexico | 2022 | 15,9% |   |   |  
+100 MW Solar | Mexico | 2022 | 10,6% |   |   |  
+100 MW Solar | Mexico | 2022 | 7,0% |   |   |  
+100 MW Solar | Mexico | 2022 | 13,5% |   |   |  
+100 MW Solar | Mexico | 2022 | 10,9% |   |   |  
+100 MW Solar | Mexico | 2022 | 12,6% |   |   |  
+100 MW Solar | Mexico | 2022 | 8,2% |   |   |  
+100 MW Solar | Mexico | 2022 | 11,0% |   |   |  
+100 MW Solar | South Africa | 2022 | 6,8% |   |   |  
+100 MW Solar | South Africa | 2022 | 12,7% |   |   |  
+100 MW Solar | South Africa | 2022 | 15,5% |   |   |  
+100 MW Solar | South Africa | 2022 | 11,0% |   |   |  
+100 MW Solar | South Africa | 2022 | 12,5% |   |   |  
+100 MW Solar | South Africa | 2022 | 6,0% |   |   |  
+100 MW Solar | South Africa | 2022 | 8,6% |   |   |  
+100 MW Solar | South Africa | 2022 | 7,8% |   |   |  
+100 MW Solar | South Africa | 2022 | 12,7% |   |   |  
+100 MW Solar | South Africa | 2022 | 17,5% |   |   |  
+100 MW Solar | South Africa | 2022 | 11,0% |   |   |  
+100 MW Solar | South Africa | 2022 | 15,5% |   |   |  
+100 MW Solar | South Africa | 2022 | 8,0% |   |   |  
+100 MW Solar | South Africa | 2022 | 8,6% |   |   |  
+250 MW Gas | Brazil | 2022 | 7,6% |   |   |  
+250 MW Gas | Brazil | 2022 | 13,0% |   |   |  
+250 MW Gas | Brazil | 2022 | 10,1% |   |   |  
+250 MW Gas | Brazil | 2022 | 12,1% |   |   |  
+250 MW Gas | Brazil | 2022 | 8,6% |   |   |  
+250 MW Gas | Brazil | 2022 | 8,9% |   |   |  
+250 MW Gas | Brazil | 2022 | 13,0% |   |   |  
+250 MW Gas | Brazil | 2022 | 13,1% |   |   |  
+250 MW Gas | Brazil | 2022 | 14,1% |   |   |  
+250 MW Gas | Brazil | 2022 | 8,6% |   |   |  
+250 MW Gas | Mexico | 2022 | 11,4% |   |   |  
+250 MW Gas | Mexico | 2022 | 10,6% |   |   |  
+250 MW Gas | Mexico | 2022 | 6,5% |   |   |  
+250 MW Gas | Mexico | 2022 | 7,3% |   |   |  
+250 MW Gas | Mexico | 2022 | 8,6% |   |   |  
+250 MW Gas | Mexico | 2022 | 8,9% |   |   |  
+250 MW Gas | Mexico | 2022 | 12,0% |   |   |  
+250 MW Gas | Mexico | 2022 | 10,6% |   |   |  
+250 MW Gas | Mexico | 2022 | 6,5% |   |   |  
+250 MW Gas | Mexico | 2022 | 7,3% |   |   |  
+250 MW Gas | Mexico | 2022 | 10,6% |   |   |  
+250 MW Gas | Mexico | 2022 | 8,9% |   |   |  
+250 MW Gas | South Africa | 2022 | 12,2% |   |   |  
+250 MW Gas | South Africa | 2022 | 13,7% |   |   |  
+250 MW Gas | South Africa | 2022 | 15,0% |   |   |  
+250 MW Gas | South Africa | 2022 | 8,0% |   |   |  
+250 MW Gas | South Africa | 2022 | 9,4% |   |   |  
+40 MW Battery | India | 2022 | 10,5% |   |   |  
+40 MW Battery | India | 2022 | 12,2% |   |   |  
+40 MW Battery | India | 2022 | 11,2% |   |   |  
+40 MW Battery | India | 2022 | 5,0% |   |   |  
+40 MW Battery | India | 2022 | 8,0% |   |   |  
+40 MW Battery | India | 2022 | 11,0% |   |   |  
+40 MW Battery | India | 2022 | 9,1% |   |   |  
+40 MW Battery | India | 2022 | 11,9% |   |   |  
+40 MW Battery | India | 2022 | 14,2% |   |   |  
+40 MW Battery | India | 2022 | 11,2% |   |   |  
+40 MW Battery | India | 2022 | 5,0% |   |   |  
+40 MW Battery | India | 2022 | 10,0% |   |   |  
+40 MW Battery | India | 2022 | 13,0% |   |   |  
+40 MW Battery | India | 2022 | 9,1% |   |   |  
+40 MW Battery | Brazil | 2022 | 7,9% |   |   |  
+40 MW Battery | Brazil | 2022 | 15,3% |   |   |  
+40 MW Battery | Brazil | 2022 | 13,0% |   |   |  
+40 MW Battery | Brazil | 2022 | 8,7% |   |   |  
+40 MW Battery | Brazil | 2022 | 10,5% |   |   |  
+40 MW Battery | Brazil | 2022 | 8,6% |   |   |  
+40 MW Battery | Brazil | 2022 | 8,5% |   |   |  
+40 MW Battery | Brazil | 2022 | 17,3% |   |   |  
+40 MW Battery | Brazil | 2022 | 13,0% |   |   |  
+40 MW Battery | Brazil | 2022 | 8,7% |   |   |  
+40 MW Battery | Brazil | 2022 | 13,5% |   |   |  
+40 MW Battery | Brazil | 2022 | 8,6% |   |   |  
+40 MW Battery | Indonesia | 2022 | 12,0% |   |   |  
+40 MW Battery | Indonesia | 2022 | 9,5% |   |   |  
+40 MW Battery | Indonesia | 2022 | 6,7% |   |   |  
+40 MW Battery | Indonesia | 2022 | 9,2% |   |   |  
+40 MW Battery | Indonesia | 2022 | 7,8% |   |   |  
+40 MW Battery | Indonesia | 2022 | 14,0% |   |   |  
+40 MW Battery | Indonesia | 2022 | 9,5% |   |   |  
+40 MW Battery | Indonesia | 2022 | 6,7% |   |   |  
+40 MW Battery | Indonesia | 2022 | 10,2% |   |   |  
+40 MW Battery | Indonesia | 2022 | 7,8% |   |   |  
+40 MW Battery | Mexico | 2022 | 10,9% |   |   |  
+40 MW Battery | Mexico | 2022 | 11,8% |   |   |  
+40 MW Battery | Mexico | 2022 | 13,9% |   |   |  
+40 MW Battery | Mexico | 2022 | 7,0% |   |   |  
+40 MW Battery | Mexico | 2022 | 11,0% |   |   |  
+40 MW Battery | Mexico | 2022 | 8,9% |   |   |  
+40 MW Battery | South Africa | 2022 | 9,4% |   |   |  
+40 MW Battery | South Africa | 2022 | 8,0% |   |   |  
+40 MW Battery | South Africa | 2022 | 15,5% |   |   |  
+40 MW Battery | South Africa | 2022 | 9,4% |   |   |  
+40 MW Battery | South Africa | 2022 | 10,8% |   |   |  
+40 MW Battery | South Africa | 2022 | 8,0% |   |   |  
+40 MW Battery | South Africa | 2022 | 17,5% |   |   |  
+40 MW Battery | South Africa | 2022 | 9,4% |   |   |  
+100 MW Solar | Brazil | 2022 | 11,3% | Median values |   |  
+100 MW Solar | India | 2022 | 9,5% | Median values |   |  
+100 MW Solar | Indonesia | 2022 | 8,3% | Median values |   |  
+100 MW Solar | Mexico | 2022 | 11,0% | Median values |   |  
+100 MW Solar | South Africa | 2022 | 11,0% | Median values |   |  
+250 MW Gas | Brazil | 2022 | 11,5% | Median values |   |  
+250 MW Gas | Mexico | 2022 | 9,5% | Median values |   |  
+250 MW Gas | South Africa | 2022 | 11,3% | Median values |   |  
+40 MW Battery | Brazil | 2022 | 10,5% | Median values |   |  
+40 MW Battery | India | 2022 | 10,8% | Median values |   |  
+40 MW Battery | Indonesia | 2022 | 9,8% | Median values |   |  
+40 MW Battery | Mexico | 2022 | 11,5% | Median values |   |  
+40 MW Battery | South Africa | 2022 | 9,8% | Median values |   |  
+50 MW Solar | Viet Nam | 2023 | 9,7% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 9,4% |   |   |  
+50 MW Solar | India | 2023 | 10,0% |   |   |  
+50 MW Solar | India | 2023 | 14,0% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 7,0% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 8,5% |   |   |  
+50 MW Solar | Viet Nam | 2023 | 9,0% |   |   |  
+50 MW Solar | Viet Nam | 2023 | 10,5% |   |   |  
+40 MW Battery | Viet Nam | 2023 | 9,0% |   |   |  
+40 MW Battery | Viet Nam | 2023 | 10,5% |   |   |  
+50 MW Solar | Brazil | 2024 | 10,8% |   |   |  
+50 MW Solar | Brazil | 2024 | 11,3% |   |   |  
+150 MW Hydro | Brazil | 2024 | 11,0% |   |   |  
+150 MW Hydro | Brazil | 2024 | 11,5% |   |   |  
+150 MW Hydro | Brazil | 2024 | 12,0% |   |   |  
+150 MW Hydro | Brazil | 2024 | 12,5% |   |   |  
+50 MW Solar | Mexico | 2024 | 8,0% |   |   |  
+50 MW Solar | Mexico | 2024 | 8,5% |   |   |  
+50 MW Solar | Brazil | 2024 | 12,7% |   |   |  
+50 MW Solar | Brazil | 2024 | 12,7% |   |   |  
+50 MW Solar | Indonesia | 2023 | 7,1% |   |   |  
+50 MW Solar | Indonesia | 2023 | 9,9% |   |   |  
+40 MW Battery | Indonesia | 2023 | 7,1% |   |   |  
+40 MW Battery | Indonesia | 2023 | 9,9% |   |   |  
+100 MW Offshore Wind | Indonesia | 2023 | 9,6% |   |   |  
+100 MW Offshore Wind | Indonesia | 2023 | 10,5% |   |   |  
+100 MW Offshore Wind | Indonesia | 2024 | 9,6% |   |   |  
+100 MW Offshore Wind | Indonesia | 2024 | 10,5% |   |   |  
+40 MW Battery | Indonesia | 2023 | 8,2% |   |   |  
+40 MW Battery | Indonesia | 2024 | 8,7% |   |   |  
+50 MW Solar | Indonesia | 2023 | 8,2% |   |   |  
+50 MW Solar | Indonesia | 2024 | 8,7% |   |   |  
+50 MW Solar | Viet Nam | 2023 | 9,2% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 10,1% |   |   |  
+40 MW Battery | Viet Nam | 2023 | 9,2% |   |   |  
+50 MW Solar | India | 2023 | 9,9% |   |   |  
+50 MW Solar | India | 2024 | 10,3% |   |   |  
+40 MW Battery | India | 2023 | 12,0% |   |   |  
+40 MW Battery | India | 2023 | 14,0% |   |   |  
+40 MW Battery | India | 2024 | 12,0% |   |   |  
+40 MW Battery | India | 2024 | 14,0% |   |   |  
+50 MW Solar | Indonesia | 2023 | 10,0% |   |   |  
+50 MW Solar | Indonesia | 2023 | 12,0% |   |   |  
+50 MW Solar | Viet Nam | 2023 | 8,0% |   |   |  
+50 MW Solar | Viet Nam | 2023 | 10,0% |   |   |  
+50 MW Solar | India | 2023 | 8,0% |   |   |  
+50 MW Solar | India | 2023 | 10,0% |   |   |  
+40 MW Battery | Indonesia | 2023 | 11,0% |   |   |  
+40 MW Battery | Indonesia | 2023 | 12,0% |   |   |  
+40 MW Battery | Viet Nam | 2023 | 11,0% |   |   |  
+40 MW Battery | Viet Nam | 2023 | 12,0% |   |   |  
+40 MW Battery | India | 2023 | 11,0% |   |   |  
+40 MW Battery | India | 2023 | 12,0% |   |   |  
+100 MW Offshore Wind | Indonesia | 2023 | 11,0% |   |   |  
+100 MW Offshore Wind | Indonesia | 2023 | 13,0% |   |   |  
+100 MW Offshore Wind | Viet Nam | 2023 | 11,0% |   |   |  
+100 MW Offshore Wind | Viet Nam | 2023 | 13,0% |   |   |  
+50 MW Solar | Brazil | 2023 | 12,0% |   |   |  
+50 MW Solar | Brazil | 2023 | 14,5% |   |   |  
+50 MW Solar | India | 2023 | 11,5% |   |   |  
+50 MW Solar | India | 2023 | 13,5% |   |   |  
+50 MW Solar | South Africa | 2023 | 13,0% |   |   |  
+50 MW Solar | South Africa | 2023 | 16,0% |   |   |  
+50 MW Solar | Brazil | 2024 | 11,5% |   |   |  
+50 MW Solar | Brazil | 2024 | 14,0% |   |   |  
+50 MW Solar | India | 2024 | 11,0% |   |   |  
+50 MW Solar | India | 2024 | 13,0% |   |   |  
+50 MW Solar | South Africa | 2024 | 12,5% |   |   |  
+50 MW Solar | South Africa | 2024 | 15,5% |   |   |  
+50 MW Solar | Mexico | 2024 | 11,0% |   |   |  
+50 MW Solar | Mexico | 2024 | 13,5% |   |   |  
+150 MW Hydro | Brazil | 2024 | 12,0% |   |   |  
+150 MW Hydro | Brazil | 2024 | 14,5% |   |   |  
+40 MW Battery | India | 2023 | 11,5% |   |   |  
+40 MW Battery | India | 2023 | 13,5% |   |   |  
+40 MW Battery | India | 2024 | 11,0% |   |   |  
+40 MW Battery | India | 2024 | 13,0% |   |   |  
+40 MW Battery | South Africa | 2024 | 12,5% |   |   |  
+40 MW Battery | South Africa | 2024 | 15,5% |   |   |  
+50 MW Solar | South Africa | 2024 | 9,0% |   |   |  
+50 MW Solar | South Africa | 2024 | 11,0% |   |   |  
+40 MW Battery | South Africa | 2024 | 9,5% |   |   |  
+40 MW Battery | South Africa | 2024 | 11,5% |   |   |  
+50 MW Solar | India | 2024 | 9,0% |   |   |  
+50 MW Solar | India | 2024 | 10,0% |   |   |  
+50 MW Solar | Indonesia | 2024 | 9,0% |   |   |  
+50 MW Solar | Indonesia | 2024 | 10,0% |   |   |  
+50 MW Solar | Indonesia | 2024 | 10,5% |   |   |  
+50 MW Solar | Indonesia | 2024 | 11,0% |   |   |  
+40 MW Battery | Indonesia | 2024 | 10,5% |   |   |  
+40 MW Battery | Indonesia | 2024 | 11,0% |   |   |  
+50 MW Solar | Indonesia | 2024 | 11,0% |   |   |  
+50 MW Solar | Brazil | 2023 | 11,9% |   |   |  
+50 MW Solar | Brazil | 2023 | 12,4% |   |   |  
+50 MW Solar | South Africa | 2023 | 9,4% |   |   |  
+50 MW Solar | South Africa | 2023 | 10,4% |   |   |  
+50 MW Solar | Indonesia | 2024 | 4,3% |   |   |  
+50 MW Solar | Indonesia | 2024 | 9,8% |   |   |  
+40 MW Battery | Indonesia | 2024 | 9,5% |   |   |  
+40 MW Battery | Indonesia | 2024 | 11,0% |   |   |  
+150 MW Hydro | Indonesia | 2024 | 11,0% |   |   |  
+150 MW Hydro | Indonesia | 2024 | 12,0% |   |   |  
+150 MW Hydro | Indonesia | 2024 | 9,0% |   |   |  
+150 MW Hydro | Indonesia | 2024 | 9,0% |   |   |  
+150 MW Hydro | Indonesia | 2024 | 7,0% |   |   |  
+150 MW Hydro | Indonesia | 2024 | 11,0% |   |   |  
+40 MW Battery | Viet Nam | 2023 | 9,0% |   |   |  
+40 MW Battery | Viet Nam | 2023 | 10,5% |   |   |  
+40 MW Battery | Indonesia | 2024 | 11,0% |   |   |  
+40 MW Battery | Indonesia | 2023 | 8,1% |   |   |  
+40 MW Battery | Indonesia | 2023 | 9,1% |   |   |  
+40 MW Battery | Indonesia | 2024 | 7,9% |   |   |  
+40 MW Battery | Indonesia | 2024 | 8,9% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 8,7% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 10,2% |   |   |  
+50 MW Solar | Indonesia | 2023 | 8,1% |   |   |  
+50 MW Solar | Indonesia | 2023 | 9,1% |   |   |  
+50 MW Solar | Indonesia | 2024 | 7,9% |   |   |  
+50 MW Solar | Indonesia | 2024 | 8,9% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 7,6% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 8,5% |   |   |  
+50 MW Solar | Viet Nam | 2023 | 6,0% |   |   |  
+50 MW Solar | Viet Nam | 2023 | 12,0% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 6,0% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 12,0% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 9,3% |   |   |  
+50 MW Solar | Viet Nam | 2024 | 9,7% |   |   |  
+50 MW Solar | Thailand | 2024 | 7,9% |   |   |  
+50 MW Solar | Philippines | 2024 | 8,1% |   |   |  
+50 MW Solar | Philippines | 2024 | 7,1% |   |   |  
+50 MW Solar | Philippines | 2024 | 8,6% |   |   |  
+50 MW Solar | Thailand | 2024 | 5,5% |   |   |  
+50 MW Solar | Thailand | 2024 | 6,3% |   |   |  
+50 MW Solar | Thailand | 2024 | 5,2% |   |   |  
+50 MW Solar | Thailand | 2024 | 7,2% |   |   |  
+50 MW Solar | Philippines | 2024 | 6,0% |   |   |  
+50 MW Solar | Philippines | 2024 | 8,0% |   |   |  
+  |   |   |   |   |   |  
+50 MW Solar | Brazil | 2023 | 12,1% | Median values |   |  
+50 MW Solar | India | 2023 | 10,0% | Median values |   |  
+50 MW Solar | Indonesia | 2023 | 9,5% | Median values |   |  
+50 MW Solar | Viet Nam | 2023 | 9,4% | Median values |   |  
+50 MW Solar | Viet Nam | 2024 | 9,0% | Median values |   |  
+50 MW Solar | Brazil | 2024 | 12,1% | Median values |   |  
+50 MW Solar | India | 2024 | 10,2% | Median values |   |  
+50 MW Solar | Indonesia | 2024 | 9,4% | Median values |   |  
+50 MW Solar | Mexico | 2024 | 9,7% | Median values |   |  
+40 MW Battery | India | 2023 | 12,0% | Median values |   |  
+40 MW Battery | Indonesia | 2023 | 9,1% | Median values |   |  
+40 MW Battery | India | 2024 | 12,5% | Median values |   |  
+40 MW Battery | Indonesia | 2024 | 9,7% | Median values |   |  
+40 MW Battery | South Africa | 2024 | 12,0% | Median values |   |  
+150 MW Hydro | Brazil | 2024 | 12,0% | Median values |   |  
+150 MW Hydro | Indonesia | 2024 | 10,0% | Median values |   |  
+50 MW Solar | Philippines | 2023 | 9,0% | Median values |   |  
+50 MW Solar | Philippines | 2024 | 8,0% | Median values |   |  
+50 MW Solar | Thailand | 2024 | 6,3% | Median values |   |  
+
+</body></html></div><!--EndFragment-->
+</body>
+</html> `_**
